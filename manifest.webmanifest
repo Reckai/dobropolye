@@ -1,0 +1,25 @@
+{
+  "name": "Доброполье",
+  "short_name": "Доброполье",
+  "description": "Прогулка по зимнему Доброполью: вечер, снег, фонари и знакомые улицы. Открывается прямо в браузере, на компьютере и на телефоне.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#0d0d12",
+  "theme_color": "#0d0d12",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
